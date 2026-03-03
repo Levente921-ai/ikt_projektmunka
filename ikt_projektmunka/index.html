@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="keywords"
+      content="HTML, form tag, bemutatás, regisztrációs forma, input text, radio button"
+    />
+    <meta
+      name="description"
+      content="form tag, label és input type text, radiogombok bemutatása"
+    />
+    <link rel="stylesheet" href="formazas.css" />
+    <title>Réthy Viktória, Süveges Levente</title>
+  </head>
+
+  <body>
+    <nav>
+      <a href="csoportmunka.html">egyik rész</a>
+    </nav>
+    <h1>Form tag bemutatása</h1>
+
+    <div class="form-section">
+      <h2>Mi az a Form Tag?</h2>
+      <p>
+        A &lt;form&gt; tag arra szolgál, hogy felhasználói adatokat gyűjtsön
+        össze és elküldjön egy szerverre.
+      </p>
+    </div>
+
+    <form method="POST" action="#" class="form-section">
+      <h2>Regisztrációs Forma</h2>
+
+      <label for="nev">Név:</label>
+      <input
+        type="text"
+        id="nev"
+        name="nev"
+        placeholder="Add meg a nevedet"
+        required
+      />
+
+      <label for="email">Email cím:</label>
+      <input
+        type="text"
+        id="email"
+        name="email"
+        placeholder="Add meg az email címed"
+        required
+      />
+
+      <label>Válassz egy kategóriát:</label>
+
+      <div class="radio-group">
+        <input type="radio" id="kezdo" name="szint" value="kezdo" />
+        <label for="kezdo" style="display: inline; font-weight: normal"
+          >Kezdő</label
+        >
+      </div>
+
+      <div class="radio-group">
+        <input type="radio" id="kozephaladó" name="szint" value="kozephaladó" />
+        <label for="kozephaladó" style="display: inline; font-weight: normal"
+          >Középhaladó</label
+        >
+      </div>
+
+      <div class="radio-group">
+        <input type="radio" id="halado" name="szint" value="halado" />
+        <label for="halado" style="display: inline; font-weight: normal"
+          >Haladó</label
+        >
+      </div>
+
+      <button type="submit">Küldés</button>
+      <button type="reset">Törlés</button>
+    </form>
+    <footer>Réthy Viktória, Süveges Levente</footer>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="keywords" content=" textarea, checkbox, select/option" />
+    <meta name="description" content="textarea, checkbox, select/option" />
+    <link rel="stylesheet" href="stilus.css" />
+    <title>Süveges Levente, Réthy Viktória</title>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">másik rész</a>
+    </nav>
+    <h1>HTML Űrlap Elemek Bemutatása</h1>
+
+    <section>
+      <h2>Checkbox</h2>
+      <p>
+        A checkbox lehetővé teszi, hogy a felhasználó több lehetőséget is
+        kiválasszon.
+      </p>
+      <div class="example">
+        <label><input type="checkbox" /> 1. lehetőség</label>
+        <label><input type="checkbox" /> 2. lehetőség</label>
+        <label><input type="checkbox" /> 3. lehetőség</label>
+      </div>
+      <p><code>&lt;input type="checkbox"&gt;</code> - checkbox létrehozása</p>
+    </section>
+
+    <section>
+      <h2>Select/option</h2>
+      <p>
+        A Select/Option lista segítségével a felhasználó egy lehetőséget
+        választhat ki.
+      </p>
+      <div class="example">
+        <label for="country">Válassz egy országot:</label>
+        <select id="country">
+          <option>-- Választás --</option>
+          <option>Magyarország</option>
+          <option>Németország</option>
+          <option>Lengyelország</option>
+          <option>Románia</option>
+        </select>
+      </div>
+      <p>
+        <code>&lt;select&gt;</code> - Lenyíló lista létrehozása,
+        <code>&lt;option&gt;</code> - Egy-egy válaszlehetőség
+      </p>
+    </section>
+
+    <section>
+      <h2>Textarea</h2>
+      <p>A textarea több soros szöveg beírására szolgál.</p>
+      <div class="example">
+        <label for="message">Írd be az üzeneted:</label>
+        <textarea
+          id="message"
+          rows="5"
+          placeholder="Ide írd a szöveget..."
+        ></textarea>
+      </div>
+      <p><code>&lt;textarea&gt;</code> - Többsoros szövegbeviteli mező</p>
+    </section>
+
+    <footer>Süveges Levente, Réthy Viktória</footer>
+  </body>
+</html>
